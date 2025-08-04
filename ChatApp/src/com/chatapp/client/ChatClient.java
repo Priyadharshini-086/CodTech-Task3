@@ -11,8 +11,6 @@ public class ChatClient {
              PrintWriter out = new PrintWriter(socket.getOutputStream(), true)) {
 
             System.out.println("Connected to chat server");
-
-            // Thread to read messages from server
             Thread readThread = new Thread(() -> {
                 try {
                     String message;
