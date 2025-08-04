@@ -24,7 +24,6 @@ public class ChatClient {
 
             readThread.start();
 
-            // Main thread to send messages to server
             String input;
             while ((input = consoleInput.readLine()) != null) {
                 out.println(input);
